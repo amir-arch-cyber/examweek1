@@ -24,10 +24,13 @@ color:white;
 font-size:12px;
 }
 .right-menu{
-    display: flex;
-    width: 12px;
-    height: 12px;
-    gap: 5px;
+display:flex;
+align-items:center;
+gap:5px;
+}
+.right-menu img{
+width:12px;
+height:12px;
 }
 .bottom-header{
 height:70px;
@@ -443,4 +446,161 @@ margin-bottom:20px;
 color:grey;
 font-size:14px;
 line-height:35px;
+}
+
+@media (max-width:510px){
+
+.top-header{
+    height:auto;
+    flex-direction:column;
+    padding:10px;
+    gap:10px;
+}
+
+.left-menu{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.right-menu{
+    justify-content:center;
+}
+
+.bottom-header{
+    justify-content:center;
+    padding:15px;
+}
+
+.section1,
+.section2,
+.section6,
+.section9,
+.section10,
+.sec4-top,
+.sec5-top,
+.sec7-top,
+.sec3-parent,
+.sec5-bottom,
+.sec7-bottom,
+.sec8-parent,
+.footer{
+    flex-direction:column;
+    gap:20px;
+}
+
+.section3,
+.section4,
+.section5,
+.section6,
+.section7,
+.section8,
+.section9,
+.section10,
+.section11,
+footer{
+    padding:40px 15px;
+}
+
+.section1,
+.section2{
+    padding:20px 15px;
+}
+
+.sec3img{
+    padding:0 15px;
+}
+
+.sec4-bottom{
+    grid-template-columns:1fr;
+    gap:30px;
+}
+
+.secbox1,
+.sec2box1,
+.sec4-left,
+.sec5-right,
+.sec6-right,
+.sec7-left,
+.sec7-box,
+.sec8-box,
+.sec9-left,
+.sec10-text{
+    width:100%;
+    box-sizing:border-box;
+}
+
+.sec2box1{
+    height:auto;
+    padding:20px;
+}
+
+.sec3-box,
+.sec5-box,
+.sec8-box{
+    width:100%;
+    box-sizing:border-box;
+}
+
+.sec4-box,
+.sec7-box{
+    flex-direction:column;
+    text-align:center;
+}
+
+.secbox1 h1{
+    font-size:28px;
+    text-align:center;
+}
+
+.secbox1 h3{
+    font-size:16px;
+    text-align:center;
+}
+
+.sec2img h1{
+    font-size:22px;
+}
+
+.section3 h1,
+.sec4-left h1,
+.sec5-right h1,
+.sec5-title,
+.sec6-right h1,
+.sec7-left h1,
+.section8 h1,
+.sec9-left h1,
+.sec10-text h1{
+    font-size:34px;
+}
+
+.section11 h1{
+    font-size:28px;
+    line-height:40px;
+}
+
+.secbox1 button{
+    width:100%;
+}
+
+.section10{
+    flex-direction:column-reverse;
+}
+
+.section1 img,
+.sec3img img,
+.sec4-right img,
+.sec5-left img,
+.sec5img img,
+.sec6-left img,
+.sec7-right img,
+.sec9-right img,
+.sec10-left img,
+img{
+    max-width:100%;
+    height:auto;
+}
+.footer{
+    text-align:center;
+}
 }
