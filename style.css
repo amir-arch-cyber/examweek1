@@ -335,3 +335,25 @@ font-size:18px;
 line-height:35px;
 color:grey;
 }
+.section9{
+padding:80px 150px;
+display:flex;
+justify-content:space-around;
+align-items:center;
+}
+.sec9-left{
+width:500px;
+}
+.sec9-left h1{
+font-size:55px;
+margin-bottom:30px;
+color:#2b0912;
+}
+.sec9-left p{
+font-size:18px;
+line-height:35px;
+color:grey;
+}
+.sec9-right img{
+width:550px;
+}
