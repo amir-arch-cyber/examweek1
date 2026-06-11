@@ -448,6 +448,118 @@ font-size:14px;
 line-height:35px;
 }
 
+@media (max-width:768px){
+
+.top-header{
+    padding:0 30px;
+}
+
+.bottom-header{
+    padding-left:30px;
+}
+
+.section1{
+    flex-direction:column;
+    text-align:center;
+    padding:30px;
+    gap:30px;
+}
+
+.section2{
+    flex-direction:column;
+    align-items:center;
+    padding:30px;
+    gap:20px;
+}
+
+.sec2box1{
+    width:90%;
+    height:auto;
+}
+
+.section3,
+.section4,
+.section5,
+.section6,
+.section7,
+.section8,
+.section9,
+.section10,
+.section11,
+footer{
+    padding:50px 30px;
+}
+
+.sec3img{
+    padding:0 30px;
+}
+
+.sec3-parent,
+.sec5-bottom,
+.sec7-bottom,
+.sec8-parent,
+.footer,
+.sec4-top,
+.sec5-top,
+.sec7-top,
+.section6,
+.section9,
+.section10{
+    flex-direction:column;
+    gap:30px;
+}
+
+.sec4-bottom{
+    grid-template-columns:1fr;
+}
+
+.secbox1,
+.sec4-left,
+.sec5-right,
+.sec6-right,
+.sec7-left,
+.sec7-box,
+.sec9-left,
+.sec10-text{
+    width:100%;
+}
+
+.section1 img,
+.sec3img img,
+.sec4-right img,
+.sec5-left img,
+.sec5img img,
+.sec6-left img,
+.sec7-right img,
+.sec9-right img,
+.sec10-left img{
+    width:100%;
+}
+
+.secbox1 button{
+    width:100%;
+}
+
+.secbox1 h1,
+.section3 h1,
+.sec4-left h1,
+.sec5-right h1,
+.sec5-title,
+.sec6-right h1,
+.sec7-left h1,
+.section8 h1,
+.sec9-left h1,
+.sec10-text h1{
+    font-size:42px;
+}
+
+.footer{
+    text-align:center;
+}
+
+}
+
+
 @media (max-width:510px){
 
 .top-header{
