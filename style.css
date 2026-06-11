@@ -1,0 +1,40 @@
+*{
+margin:0;
+padding:0;
+}
+.top-header{
+background:#6d3f4b;
+height:25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 150px;
+}
+.left-menu{
+display:flex;
+gap:40px;
+}
+.left-menu p{
+color:white;
+font-size:12px;
+}
+.right-menu p{
+color:white;
+font-size:12px;
+}
+.right-menu{
+    display: flex;
+    width: 12px;
+    height: 12px;
+    gap: 5px;
+}
+.bottom-header{
+height:70px;
+background:white;
+display:flex;
+align-items:center;
+padding-left:150px;
+}
+.bottom-header img{
+width:180px;
+}
