@@ -130,7 +130,7 @@ color:grey;
 }
 .section4{
 padding: 80px 200px;
-background-color: rgb(222, 222, 222);
+background-color: #F2F2F2;
 }
 .sec4-top{
 display:flex;
@@ -230,4 +230,27 @@ font-size:18px;
 .sec5img{
     display: flex;
     justify-content: center;
+}
+.section6{
+padding:80px 150px;
+display:flex;
+justify-content:space-evenlyg;
+align-items:center;
+}
+.sec6-left img{
+width:500px;
+}
+.sec6-right{
+width:700px;
+}
+.sec6-right h1{
+font-size:55px;
+margin-bottom:30px;
+color:#2b0912;
+}
+.sec6-right p{
+font-size:18px;
+line-height:35px;
+color:grey;
+margin-bottom:40px;
 }
